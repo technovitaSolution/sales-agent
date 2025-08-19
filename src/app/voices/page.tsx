@@ -324,7 +324,7 @@ export default function VoicesPage() {
 
         <TabsContent value="my-voices">
           <div className="text-center py-12">
-            <p className="text-muted-foreground">You haven't created any voices yet.</p>
+            <p className="text-muted-foreground">You haven&apos;t created any voices yet.</p>
           </div>
         </TabsContent>
 
@@ -336,7 +336,7 @@ export default function VoicesPage() {
 
         <TabsContent value="collections">
           <div className="text-center py-12">
-            <p className="text-muted-foreground">You haven't created any collections yet.</p>
+            <p className="text-muted-foreground">You haven&apos;t created any collections yet.</p>
           </div>
         </TabsContent>
       </Tabs>

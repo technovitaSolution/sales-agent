@@ -26,7 +26,7 @@ export default function PhoneNumbersPage() {
           <div className="space-y-2">
             <h3 className="text-xl font-semibold">No phone numbers</h3>
             <p className="text-muted-foreground max-w-md">
-              You don't have any phone numbers yet.
+              You don&apos;t have any phone numbers yet.
             </p>
           </div>
           <Button>

@@ -174,7 +174,7 @@ export default function IntegrationsPage() {
           <div className="space-y-2">
             <h3 className="text-xl font-semibold">Need a Custom Integration?</h3>
             <p className="text-muted-foreground max-w-md">
-              Don't see your tool listed? We can build custom integrations for your business needs.
+              Don&apos;t see your tool listed? We can build custom integrations for your business needs.
             </p>
           </div>
           <Button>
